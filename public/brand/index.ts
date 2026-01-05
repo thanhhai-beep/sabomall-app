@@ -1,0 +1,5 @@
+export const LOGO_1688 = "/brand/logo-1688.svg"
+export const LOGO_SABO_MALL_1688 = "/brand/logo_new.svg"
+export const LOGO_GOBIZ = "/brand/logo-gobiz.svg"
+export const LOGO_UBOX = "/brand/logo-ubox.svg"
+export const LOGO_VELA_CORP = "/brand/logo-vela-corp.svg"

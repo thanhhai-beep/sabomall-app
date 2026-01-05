@@ -1,0 +1,52 @@
+{
+  "productImages": "https://down-vn.img.susercontent.com/file/a6f5d36d0f34dcc39e0d3f4e239fe72a",
+  "stock": 9770,
+  "categoryId_vn": [
+    "11035567_11035568_100230",
+    "11035567_11035568_100229",
+    "11035567_11035568_100232",
+    "11035567_11035572_100236",
+    "11035567_11035572_100231",
+    "11035567_11035572_100233",
+    "11035567_11035572_100234",
+    "11035567_11035572_100237",
+    "11035567_11035568_100230",
+    "11035567_11035568_100232"
+  ],
+  "categoryId_cn": "122194006",
+  "weight": 0.2539,
+  "vietnam": {
+    "7_days": {
+      "totalSold": null,
+      "price": null,
+      "revenue": null
+    },
+    "30_days": {
+      "totalSold": null,
+      "price": null,
+      "revenue": null
+    },
+    "all": {
+      "totalSold": 59295,
+      "price": 126589,
+      "revenue": 7506086
+    }
+  },
+  "china": {
+    "7_days": {
+      "totalSold": null,
+      "price": null,
+      "revenue": null
+    },
+    "30_days": {
+      "totalSold": null,
+      "price": null,
+      "revenue": null
+    },
+    "all": {
+      "totalSold": 1000,
+      "price": 35.5,
+      "revenue": 35500
+    }
+  }
+}

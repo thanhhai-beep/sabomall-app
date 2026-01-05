@@ -1,0 +1,7 @@
+.storybook
+node_modules
+build
+coverage
+.next
+.github
+.k8s

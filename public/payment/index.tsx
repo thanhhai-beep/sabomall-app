@@ -1,0 +1,8 @@
+export const PAYMENT_SUCCESS = "/payment/payment_success.png"
+export const PAYMENT_FAILED = "/payment/payment_failed.png"
+export const PAYMENT_CHECK_QR = "/payment/payment_check_qr.png"
+export const PAYMENT_CB_PAY = "/payment/payment_cb_pay.png"
+export const PAYMENT_WORLD_FIRST = "/payment/payment_world_first.png"
+export const PAYMENT_QR = "/payment/payment_qr.png"
+export const PROCESS_DEPOSIT = "/payment/process_deposit.png"
+export const LACK_OR_MONEY = "/payment/lack_of_money.png"

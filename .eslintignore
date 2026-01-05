@@ -1,0 +1,5 @@
+*.js
+.storybook
+.next
+node_modules
+.githu
